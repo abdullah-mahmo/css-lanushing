@@ -1,10 +1,11 @@
 div{
 
-    background-color: blue;
-    width: 300px;
-    padding: 10px;
-    border:10px solid red;
-    outline: 10px solid blue;
-    border-radius: 10px;
+    background-color: #EEE;
+
+    width: 200PX;
+    height: 60px;
+    padding: 10PX;
+    margin: 10PX;
+    
 
 }
