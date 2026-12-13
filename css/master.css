@@ -1,21 +1,14 @@
-.one{
+div  p{
 
-background-color: aqua;
+    color: red;
 }
 
-.two{
-background-color:darkgray ;
+div .special{
 
-}
-.three{
-background-color:yellow ;
-
+    color: aqua;
 }
 
-.one,
-.two,
-.three{
+.special{
 
-    width: 200px;
-    height: 90px;
+    color: aquamarine;
 }
