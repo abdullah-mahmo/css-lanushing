@@ -1,11 +1,21 @@
-div{
+.one{
 
-    background-color: #EEE;
+background-color: aqua;
+}
 
-    width: 200PX;
-    height: 60px;
-    padding: 10PX;
-    margin: 10PX;
-    
+.two{
+background-color:darkgray ;
 
+}
+.three{
+background-color:yellow ;
+
+}
+
+.one,
+.two,
+.three{
+
+    width: 200px;
+    height: 90px;
 }
